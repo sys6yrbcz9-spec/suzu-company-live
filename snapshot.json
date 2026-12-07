@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 4,
-  "asOfMinute": "2026-12-07T06:40Z",
+  "revision": 5,
+  "asOfMinute": "2026-12-07T06:58Z",
   "status": "実データ",
   "members": [
     {
@@ -29,7 +29,7 @@
     {
       "id": "SO-DEV-002",
       "title": "すずカンパニーWeb（ライブ可視化）",
-      "stage": "公開範囲の確定と一般公開の承認"
+      "stage": "一般公開版"
     },
     {
       "id": "NOTE-7NIGHT",
