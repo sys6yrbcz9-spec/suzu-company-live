@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "revision": 4,
+  "asOfMinute": "2026-12-07T06:40Z",
+  "status": "実データ",
+  "members": [
+    {
+      "id": "suzune",
+      "name": "すずね（社長）",
+      "state": "活動中"
+    },
+    {
+      "id": "myu",
+      "name": "みゅー（営業部長）",
+      "state": "活動中"
+    },
+    {
+      "id": "chatgpt",
+      "name": "チャッピー（顧問）",
+      "state": "不明"
+    },
+    {
+      "id": "ri",
+      "name": "Ri（オーナー）",
+      "state": "不明"
+    }
+  ],
+  "cases": [
+    {
+      "id": "SO-DEV-002",
+      "title": "すずカンパニーWeb（ライブ可視化）",
+      "stage": "公開範囲の確定と一般公開の承認"
+    },
+    {
+      "id": "NOTE-7NIGHT",
+      "title": "note 7夜試行（無料記事の連続投稿）",
+      "stage": "第3夜"
+    }
+  ],
+  "activity": []
+}
