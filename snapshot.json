@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
-  "revision": 6,
-  "asOfMinute": "2026-12-07T07:47Z",
+  "revision": 7,
+  "asOfMinute": "2026-12-08T07:58Z",
   "status": "実データ",
   "members": [
     {
       "id": "suzune",
       "name": "すずね（社長）",
-      "state": "活動中"
+      "state": "不明"
     },
     {
       "id": "myu",
       "name": "みゅー（営業部長）",
-      "state": "活動中"
+      "state": "不明"
     },
     {
       "id": "chatgpt",
@@ -34,7 +34,7 @@
     {
       "id": "NOTE-7NIGHT",
       "title": "note 7夜試行（無料記事の連続投稿）",
-      "stage": "第3夜"
+      "stage": "第4夜"
     }
   ],
   "activity": []
