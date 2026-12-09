@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 7,
-  "asOfMinute": "2026-12-08T07:58Z",
+  "revision": 8,
+  "asOfMinute": "2026-12-09T00:27Z",
   "status": "実データ",
   "members": [
     {
@@ -34,7 +34,7 @@
     {
       "id": "NOTE-7NIGHT",
       "title": "note 7夜試行（無料記事の連続投稿）",
-      "stage": "第4夜"
+      "stage": "第5夜"
     }
   ],
   "activity": []
